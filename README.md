@@ -1,3 +1,9 @@
+> **This repository has moved.** The data service now lives in
+> [`backend/`](https://github.com/xanderfehsenfeld/oceanography-website-demo/tree/main/backend)
+> of [oceanography-website-demo](https://github.com/xanderfehsenfeld/oceanography-website-demo),
+> with this repository's full history. It deploys from there; this repository
+> is archived and no longer deploys.
+
 # Liveocean Data Service
 
 Application and database to fetch, transform, store, and serve data from University of Washington's [LiveOcean](https://faculty.washington.edu/pmacc/LO/LiveOcean.html) service.
